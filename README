@@ -1,11 +1,18 @@
-Code for .env file usage : https://www.youtube.com/watch?v=-NfsmF-6BHo
+# Sources and Citations
+- Using a .env file for credentials (video): https://www.youtube.com/watch?v=-NfsmF-6BHo
+
+- Using enum in a Mongoose schema (recipe type field): https://www.geeksforgeeks.org/mongodb/how-to-create-and-use-enum-in-mongoose/
+
+- Bootstrap select dropdown (meal type on the add form): https://www.w3schools.com/bootstrap5/bootstrap_form_select.php
+
+- type="number" input (servings on the add form): https://www.w3schools.com/tags/tryit.asp?filename=tryhtml5_input_type_number
+
+- In-class lecture code (INFR3120): the recipe list table was adapted from the class book list example.
 
 
-https://www.geeksforgeeks.org/mongodb/how-to-create-and-use-enum-in-mongoose/ Enum for scheme creation
 
+# Githup Repo Link
+- https://github.com/Akeem34/Assignment-3-CRUD-Operation.git
 
-
-Dropdown sections for meal type in add/recipe :https://www.w3schools.com/bootstrap5/bootstrap_form_select.php
-
-
-type = number for servings in add/recipe : https://www.w3schools.com/tags/tryit.asp?filename=tryhtml5_input_type_number
+# Live Render Link
+- https://assignment-3-crud-operation.onrender.com/recipes
